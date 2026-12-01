@@ -53,7 +53,7 @@ const pathFor = (key, l) => {
   const x = BY[key]; return `${pre}/${x.c}/${x.s}/`;
 };
 const url = (key, l) => SITE + pathFor(key, l);
-const PERSON = { '@type': 'Person', name: 'Julia Vaskul', url: SITE + '/' };
+const PERSON = { '@type': 'Person', '@id': SITE + '/#julia', name: 'Julia Vaskul', url: SITE + '/' };
 
 const L = {
   en: {
